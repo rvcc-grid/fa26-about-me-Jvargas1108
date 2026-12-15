@@ -12,7 +12,7 @@ When I was picking a color group a few weeks ago, I decided to choose something 
 #001266 - is the main color and is a strogn blue acting as my background
 #5E0066 - this complimented my blue as a roryal purple, espcially when I learned about the garidnet option, which I added for my background 
 #666100 - I had to pick a yellow, which was opposite of my blue and purple because this would be what my text would be. Easy to read and stood out in front of these two colors.
-#662E00 - Lasty, I had this bronze color, which was a backup if I needed to change or add anything. I used here and there but mostly for text where the primary yellow didn’t work. 
+#662E00 - Lasty, I had this bronze color, which was a backup if I needed to change or add anything. I used here and there but mostly for text where the primary yellow didn’t work. 1 
 
 Citations:
 https://sirv.com/help/guides/hover-swap/
