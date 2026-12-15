@@ -21,7 +21,7 @@
     <header>
         <nav class="navbar">
             <div class="logo">
-                <img src="img/bob.svg" class="log-img" alt="blue origami bird" />
+                <img src="img/logo.png" class="log-img" alt="user initials JV" />
                 <h1 class="logo-title"> Web Dev I - Online! </h1>
             </div>
             <div class="navbar-links">
@@ -45,10 +45,22 @@
             </div>
         </section>
         <section id="bio">
-            <p> I hope to be more knowledgeable in the field of information and technology.</p>
-            <p> I hope to get hired in a more advanced position than the one I am currently in.</p>
-            <p> To do so I have been taking courses and gaining experience. <br> I also hope to gain some certifcations
-                by the end of the year to beef up my resume.</p>
+            <img src="img/personal-photo.JPG"
+                alt="personal photo of author infront of Metlife stadium with a steelers beanie" class="bio-photo">
+            <p> Hello, all visitors of my page. I would like to first thank everyone for taking the time to view my
+                first major coding project. It was a battle at first learning all the rules and specifications that come
+                with designing a web page. I am currently working toward my Information Technology degree at Raritan
+                Valley Community College (RVCC) and hope to transfer to a college in New Jersey to reach my final goal
+                of a B.S. in Information Technology</p>
+            <p> I am a native New Jersey resident, but I have had the pleasure of traveling to some wonderful places,
+                like Costa Rica, Arizona, Las Vegas, and Disney World. I currently have Japan planned for my honeymoon
+                with my wife next year, and I hope to continue traveling the world with her without slowing down. When I
+                am not traveling, I enjoy camping and fishing throughout the state, and I also love playing video games
+                when I have the time. Games like World of Warcraft and Total War: Warhammer III have been in my rotation
+                and eating up my free time.</p>
+            <p> In the end, I am an average person who currently works in an interim IT role, and I hope to be promoted
+                or find a new job by the end of next year, after completing my time here at RVCC.
+            </p>
 
         </section>
     </main>
@@ -58,9 +70,9 @@
         <section id="interests">
             <h2>Personal Interests</h2>
             <ul id="list">
-                <li>I enjoy Warhammer 40k</li>
-                <li>The Pitsburgh Steelers are my favorite NFL team</li>
-                <li>Berserk is one of my favorite manga series</li>
+                <li>I enjoy Warhammer 40k media like their novels and games</li>
+                <li>The Pitsburgh Steelers are my favorite NFL team sice I was a child</li>
+                <li>Berserk is one of my favorite manga series of all time</li>
             </ul>
         </section>
 
@@ -92,30 +104,90 @@
         </figure>
     </div>
 
-    <section>
-        <h2> Frankenstein By: Mary Shelley</h2>
-        <div id="article">
-            <p>The moon had disappeared from the night, and again, with a lessened form, showed itself, while I
-                still remained in the forest. My sensations had by this time become distinct, and my mind received
-                every day additional ideas. My eyes became accustomed to the light and to perceive objects in their
-                right forms; I distinguished the insect from the herb, and by degrees, one herb from another.</p>
+    <section id="article">
+        <h2> Using Image Hover Effects to Make Your Gallery Pop!</h2>
+        <p>The visual effect that I chose today was the “image hover effect,” which can be used when creating a web
+            page. I highly recommend using it because of the pop that this effect can bring to anyone’s page, especially
+            for those who want their images or other elements to stand out. It could be a simple zoom-in on an element,
+            which can attract people to focus on it, or, from an accessibility standpoint, it can allow users to easily
+            see a photo or text that might be difficult for others to see. I have used an example of this within the
+            images in my gallery, where a user can hover over an image and it slightly zooms in and grabs the user’s
+            attention.</p>
+        <p>Some other uses are when retailers use the same idea, but rather than zooming in, the image changes and
+            provides a side or rear view of the item that a customer may be viewing. Rather than clicking on the item
+            and opening a new page, a user can hover over the photo and get a snippet of different views. However,
+            devices that use touchscreens, like smartphones or tablets, don’t have a cursor that allows the user to
+            hover over an element with this effect. On these devices, tapping an element may either skip the hover state
+            entirely or require an extra tap to activate a link. This can be a hindrance for certain individuals or ruin
+            their experience on the site, which is always on the minds of website creators. Because of this, essential
+            information or critical navigation controls should never be hidden exclusively behind a hover effect.
+            Sometimes, a caption may be included below the text or photo, instructing the user to double-tap the element
+            in question. Overall, hover effects work best when they are subtle, consistent, and used with purpose, so
+            they enhance the design without distracting visitors.
+        </p>
+        <p>When writing this effect, it’s best to remember that you must wrap whatever you want to affect with this
+            visual. We’ll use an image as an example. You must wrap the image in question in a
+        <div> container so that you can control how it acts and make any visual adjustments in your style.css file.
+            Next, we head over to our style.css file and add .image-container img, and from here we can add our effect,
+            which is written as transition. From here we can set the speed of the image transition, whether it changes
+            to a new image, and the depth of the zoom on the image we want affected. This was something new that I
+            learned while doing this final project, and I included it in my gallery as an example. Below, I have
+            included some examples of the different transitions that individuals can use on their web pages. I recommend
+            testing each transition in different browsers to confirm that it looks smooth and works as expected. Small
+            adjustments to timing and scale can make a noticeable difference in how polished the final page feels.
 
-            <p>It was on a dreary night of November that I beheld the accomplishment of my toils. With an anxiety
-                that almost amounted to agony, I collected the instruments of life around me, that I might infuse a
-                spark of being into the lifeless thing that lay at my feet. It was already one in the morning; the
-                rain pattered dismally against the panes, and my candle was nearly burnt out.</p>
+            </p>
 
-            <p>We passed a few sad hours until eleven o'clock, when the trial was to commence. My father and the
-                rest of the family being obliged to attend as witnesses, I accompanied them to the court. During the
-                whole of this wretched mockery of justice I suffered living torture. It was to be decided whether
-                the result of my curiosity and lawless devices would cause the death of two of my fellow beings.</p>
+            <div class="hover-showcase">
 
-            <p>The summer months passed while I was thus engaged, heart and soul, in one pursuit. It was a most
-                beautiful season; never did the fields bestow a more plentiful harvest or the vines yield a more
-                luxuriant vintage, but my eyes were insensible to the charms of nature. And the same feelings which
-                made me neglect the scenes around me caused me also to forget those friends who were so many miles
-                absent.</p>
-        </div>
+                <div class="hover-card">
+                    <div class="image-container zoom-hover">
+                        <img src="img/statue-640w.jpg" alt="Warhammer 40k Space Marine Statue">
+                    </div>
+                    <h3>1. Zoom In</h3>
+                </div>
+
+
+                <div class="hover-card">
+                    <div class="image-container swap-hover">
+                        <img src="img/sport-640w.jpg" alt="Heinz Field front view" class="img-front">
+                        <img src="img/manga-640w.jpg" alt="Alternate view on hover" class="img-back">
+                    </div>
+                    <h3>2. Image Swap</h3>
+                </div>
+
+                <div class="hover-card">
+                    <div class="image-container overlay-hover">
+                        <img src="img/manga-640w.jpg" alt="Guts from Berserk">
+                        <div class="overlay-text">Guts &amp; Zodd — Berserk</div>
+                    </div>
+                    <h3>3. Caption Overlay</h3>
+                </div>
+            </div>
+
+            <div class="article-citations">
+                <h3>References:Sources</h3>
+                <div class="links">
+                    <ul>
+                        <li>
+                            <a
+                                href="https://cloudinary.com/guides/front-end-development/change-image-on-hover-with-html-and-css">Change
+                                Image on Hover with HTML and CSS | Cloudinary </a>
+                        </li>
+                    <li>
+
+                        <a href="https://www.w3schools.com/css/css3_images_hover.asp"> CSS Image Hover Effects |
+                            W3Schools </a>
+
+                    </li>
+                    <li>
+                        <a href="https://sirv.com/help/guides/hover-swap/"> Sirv.com</a>
+                    </li>
+
+                    </ul>
+                </div>
+            </div>
+
     </section>
 
     <section id="contact">
@@ -172,8 +244,10 @@
     </section>
 
     <footer>
-        &copy; 2026 Joshua Vargas Murillo
-
+        <p> &copy; 2026 Joshua Vargas Murillo</p>
+        <p><a
+                href="https://rvcc-grid.github.io/fa26-about-me-Jvargas1108/">https://rvcc-grid.github.io/fa26-about-me-Jvargas1108/</a>
+        </p>
     </footer>
 
     <script src="https://web3forms.com/client/script.js" async defer></script>

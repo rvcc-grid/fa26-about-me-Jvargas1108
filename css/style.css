@@ -1,7 +1,7 @@
 body {
     font-family: 'Edu QLD Hand', cursive;
-    background-color: #001266;
-    color: #BB9C3E
+    background: radial-gradient(circle, #5e0066, #001266);
+    color: #666100;
 }
 
 h1,
@@ -11,14 +11,14 @@ h4,
 h5,
 h6 {
     font-family: "Libre Caslon Condensed", serif;
-    color: #BB9C3E;
+    color: #666100;
     font-size: 50pt;
 }
 
 #header {
     text-align: center;
-    background: linear-gradient(to bottom, #001266, #7387e6);
-    color: #BB9C3E;
+    background: linear-gradient(to right, #001266, #5e0066);
+    color: #666100;
     border-radius: 10px;
 }
 
@@ -28,6 +28,8 @@ h6 {
     justify-content: space-between;
     align-items: flex-start;
     gap: 30px;
+    border: 10px solid #662E00;
+    border-radius: 10px;
 
 }
 
@@ -52,40 +54,76 @@ h6 {
     aspect-ratio: 16/9;
     height: auto;
     width: 70%;
-    border: 6px solid #BB9C3E;
+    border: 6px solid #666100;
     border-radius: 10px;
-    box-shadow: 0px 0px 10px #BB9C3E;
+    box-shadow: 0px 0px 10px #666100;
 
 }
 
 #list {
     font-size: 15pt;
     font-weight: 500;
-    color: #BB9C3E;
+    color: #666100;
+}
+
+.gallery-container {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 25px;
+    padding: 20px;
+}
+
+.galler-container figure {
+    text-align: center;
+    margin: 0;
+    flex: 1 1 320px;
+    max-width: 400px;
+}
+
+.gallery-container figcaption {
+    font-size: 1.5rem;
+    margin-top: 0.5rem;
 }
 
 .gallery-container img {
     margin: 0 auto;
     padding: 10px;
-    border: 6px solid #BB9C3E;
-    box-shadow: 0px 0px 10px #BB9C3E;
+    border: 6px solid #666100;
+    box-shadow: 0px 0px 10px #666100;
     box-sizing: border-box;
     border-radius: 10px;
     width: 100%;
     max-width: 400px;
     height: 450px;
+    object-fit: cover;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
 
+}
+
+.gallery-container img:hover {
+    transform: scale(1.05);
+    box-shadow: 0px 0px 20px #662e00;
+    border-color: #662e00;
+    cursor: pointer;
 }
 
 #hero,
 footer {
     text-align: center;
     font-weight: bold;
-    background: linear-gradient(to bottom, #7387e6, #002966);
+    background: linear-gradient(to bottom, #5e0066, #002966);
     padding: 30px;
-    color: #FFFFFF;
-    border: 10px solid #BB9C3E;
+    color: #662e00;
+    border: 10px solid #666100;
     border-radius: 10px;
+}
+
+footer a {
+    color: #666100;
+    text-decoration: underline;
 }
 
 #hero img {
@@ -95,8 +133,129 @@ footer {
 
 #bio {
     text-align: center;
-    font-size: 19pt;
+    font-size: 15pt;
+    font-weight: 500;
 }
+
+.bio-photo{
+    float: right;
+    width: 500px;
+    height: auto;
+    margin: 0 25px 15px 0;
+    border-radius: 10px;
+    border: 6px solid #662e00;
+    box-shadow: 0px 0px 20px #662e00;
+}
+
+#article {
+    max-width: 1000%;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: left;
+    font-weight: bold;
+    line-height: 1.6;
+    border: 10px solid #662e00;
+}
+
+.hover-showcase {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+    column-span: all;
+}
+
+.hover-card {
+    flex: 1 1 250px;
+    max-width: 290px;
+    background: #0a0a2a;
+    border: 4px solid #666100;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 0 12px rgba(102, 97, 0, 0.6);
+}
+
+.hover-card h3 {
+    font-size: 20pt;
+    margin: 12px 0 8px;
+    color: #c2b800;
+}
+
+.hover-card code {
+    display: block;
+    font-size: 0.85rem;
+    color: #ffffff;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+.image-container {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 8px;
+    border: 3px solid #c2b800;
+    cursor: pointer;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.zoom-hover:hover img {
+    transform: scale(1.18);
+}
+
+.swap-hover img {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.swap-hover .img-back {
+    opacity: 0;
+}
+
+.swap-hover:hover .img-back {
+    opacity: 1;
+}
+
+.overlay-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    color: #c2b800;
+    font-weight: bold;
+    padding: 10px;
+    transform: translateY(100%);
+    transition: transform 0.35s ease;
+}
+
+.overlay-hover:hover .overlay-text {
+    transform: translateY(0);
+}
+
+.article-citations {
+    font-style: italic;
+    font-size: 1.2rem;
+    margin: 20px 0;
+    padding-left: 20px;
+    border-left: 4px solid #c2b800;
+}
+
+#article a {
+    color: #c2b800;
+    text-decoration: underline;
+}
+
 
 @media screen and (min-width: 60em) {
 
@@ -136,6 +295,7 @@ footer {
 #contact p {
     text-align: right;
     margin: 0;
+    font-weight: bold;
 }
 
 #contact ul {
@@ -144,6 +304,7 @@ footer {
     margin: 0;
     padding: 0;
     list-style: none;
+    font-weight: bold;
 }
 
 #contact label{
@@ -160,9 +321,7 @@ footer {
 
 @media screen and (min-width: 100em) {
     .gallery-container {
-        display: flex;
         flex-wrap: wrap;
-        grid-template-columns: 1fr 1fr 1fr;
         gap: 20px;
 
     }
