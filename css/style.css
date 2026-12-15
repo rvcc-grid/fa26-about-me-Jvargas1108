@@ -147,6 +147,116 @@ footer a {
     box-shadow: 0px 0px 20px #662e00;
 }
 
+#article {
+    max-width: 1000%;
+    margin: 40px auto;
+    padding: 30px;
+    text-align: left;
+    font-weight: bold;
+    line-height: 1.6;
+    border: 10px solid #662e00;
+}
+
+.hover-showcase {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 25px;
+    margin-top: 30px;
+    column-span: all;
+}
+
+.hover-card {
+    flex: 1 1 250px;
+    max-width: 290px;
+    background: #0a0a2a;
+    border: 4px solid #666100;
+    border-radius: 10px;
+    padding: 15px;
+    text-align: center;
+    box-shadow: 0 0 12px rgba(102, 97, 0, 0.6);
+}
+
+.hover-card h3 {
+    font-size: 20pt;
+    margin: 12px 0 8px;
+    color: #c2b800;
+}
+
+.hover-card code {
+    display: block;
+    font-size: 0.85rem;
+    color: #ffffff;
+    padding: 8px;
+    border-radius: 6px;
+}
+
+.image-container {
+    position: relative;
+    width: 100%;
+    height: 200px;
+    overflow: hidden;
+    border-radius: 8px;
+    border: 3px solid #c2b800;
+    cursor: pointer;
+}
+
+.image-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform 0.4s ease, opacity 0.4s ease;
+}
+
+.zoom-hover:hover img {
+    transform: scale(1.18);
+}
+
+.swap-hover img {
+    position: absolute;
+    top: 0;
+    left: 0;
+}
+
+.swap-hover .img-back {
+    opacity: 0;
+}
+
+.swap-hover:hover .img-back {
+    opacity: 1;
+}
+
+.overlay-text {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    color: #c2b800;
+    font-weight: bold;
+    padding: 10px;
+    transform: translateY(100%);
+    transition: transform 0.35s ease;
+}
+
+.overlay-hover:hover .overlay-text {
+    transform: translateY(0);
+}
+
+.article-citations {
+    font-style: italic;
+    font-size: 1.2rem;
+    margin: 20px 0;
+    padding-left: 20px;
+    border-left: 4px solid #c2b800;
+}
+
+#article a {
+    color: #c2b800;
+    text-decoration: underline;
+}
+
+
 @media screen and (min-width: 60em) {
 
 
