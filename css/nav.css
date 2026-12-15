@@ -24,14 +24,14 @@ main {
 
 /* navbar */
 .navbar {
-    background: linear-gradient(to left, #001266, #7387e6);
-    color: #BB9C3E;
+    background: linear-gradient(to left, #001266, #5e0066);
+    color: #666100;
     display: flex;
     flex-direction: column;
     font-size: 1.2rem;
     margin-bottom: .5rem;
     font-weight: bold;
-    border: solid #f5c229d7;
+    border: solid #662e00;
     padding: 1rem;
 }
 
@@ -68,14 +68,14 @@ main {
 */
 
 .navbar-links a {
-    color: #f5c229d7;
-    background-color: #002966;
+    color: #666100;
+    background-color: #001266;
     font-size: 1.5rem;
     padding: 1rem 1.2rem;
     border-radius: 50%;
-    border: solid #f5c229d7;
+    border: solid #666100;
     letter-spacing: 2px;
-    background: linear-gradient(to right, #181a20, #1d328fd7);
+    background: linear-gradient(to right, #5e0066, #001266);
     display: inline-block;
 }
 

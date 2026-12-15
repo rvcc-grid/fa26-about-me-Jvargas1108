@@ -1,7 +1,7 @@
 body {
     font-family: 'Edu QLD Hand', cursive;
-    background-color: #001266;
-    color: #BB9C3E
+    background: radial-gradient(circle, #5e0066, #001266);
+    color: #666100;
 }
 
 h1,
@@ -11,14 +11,14 @@ h4,
 h5,
 h6 {
     font-family: "Libre Caslon Condensed", serif;
-    color: #BB9C3E;
+    color: #666100;
     font-size: 50pt;
 }
 
 #header {
     text-align: center;
-    background: linear-gradient(to bottom, #001266, #7387e6);
-    color: #BB9C3E;
+    background: linear-gradient(to bottom, #001266, #5e0066);
+    color: #666100;
     border-radius: 10px;
 }
 
@@ -52,23 +52,23 @@ h6 {
     aspect-ratio: 16/9;
     height: auto;
     width: 70%;
-    border: 6px solid #BB9C3E;
+    border: 6px solid #666100;
     border-radius: 10px;
-    box-shadow: 0px 0px 10px #BB9C3E;
+    box-shadow: 0px 0px 10px #666100;
 
 }
 
 #list {
     font-size: 15pt;
     font-weight: 500;
-    color: #BB9C3E;
+    color: #666100;
 }
 
 .gallery-container img {
     margin: 0 auto;
     padding: 10px;
-    border: 6px solid #BB9C3E;
-    box-shadow: 0px 0px 10px #BB9C3E;
+    border: 6px solid #666100;
+    box-shadow: 0px 0px 10px #666100;
     box-sizing: border-box;
     border-radius: 10px;
     width: 100%;
@@ -81,10 +81,10 @@ h6 {
 footer {
     text-align: center;
     font-weight: bold;
-    background: linear-gradient(to bottom, #7387e6, #002966);
+    background: linear-gradient(to bottom, #5e0066, #002966);
     padding: 30px;
-    color: #FFFFFF;
-    border: 10px solid #BB9C3E;
+    color: #662e00;
+    border: 10px solid #666100;
     border-radius: 10px;
 }
 
@@ -136,6 +136,7 @@ footer {
 #contact p {
     text-align: right;
     margin: 0;
+    font-weight: bold;
 }
 
 #contact ul {
@@ -144,6 +145,7 @@ footer {
     margin: 0;
     padding: 0;
     list-style: none;
+    font-weight: bold;
 }
 
 #contact label{

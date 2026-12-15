@@ -1,0 +1,3 @@
+Copyright (c) 2026 Joshua Vargas Murillo. All rights reserved.
+This project and its contents—including source code, design, written text, graphics, and media—were created by Joshua Vargas Murillo for IDMX-225-98V (Fall 2026).
+No part of this repository or website may be copied, distributed, modified, or submitted as coursework by others without prior written permission from the author. Instructors and authorized reviewers may view and evaluate this work for grading and academic purposes.
